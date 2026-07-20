@@ -1,0 +1,73 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back Card (Tilted Left) -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M32.8,38.5 L67.2,31.2 L75.5,70.3 L41.1,77.6 Z"
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Front Card (Tilted Right) -->
+    <path
+        android:pathData="M39.6,31.3 L74.2,38.4 L66.3,77.6 L31.7,70.5 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="74.2"
+                android:endY="77.6"
+                android:startX="31.7"
+                android:startY="31.3"
+                android:type="linear">
+                <item android:color="#FF8A2387" android:offset="0.0"/>
+                <item android:color="#FFE94057" android:offset="0.5"/>
+                <item android:color="#FFF27121" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Mountain Landscape inside Front Card -->
+    <path
+        android:fillColor="#44FFFFFF"
+        android:pathData="M36.7,59.3 L48.0,48.0 L57.5,56.5 L64.8,49.2 L71.5,55.9 L69.3,67.0 L34.7,59.9 Z" />
+
+    <!-- Sun inside Front Card -->
+    <path
+        android:fillColor="#FFFFEB3B"
+        android:pathData="M 60.5,41.5 A 3.5,3.5 0 1,1 53.5,40.1 A 3.5,3.5 0 1,1 60.5,41.5 Z" />
+
+    <!-- Swipe / Sweep Motion Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 24,78 C 38,88 64,88 80,72 C 88,64 92,52 86,42"
+        android:strokeColor="#FFF27121"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 28,82 C 42,92 68,92 84,76 C 92,68 96,56 90,46"
+        android:strokeColor="#FFE94057"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkles / Sweep clean effects -->
+    <!-- Sparkle 1 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M81,32 L83,35 L86,36 L83,37 L81,40 L79,37 L76,36 L79,35 Z" />
+
+    <!-- Sparkle 2 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M23,45 L24,47 L26,48 L24,49 L23,51 L22,49 L20,48 L22,47 Z" />
+</vector>
